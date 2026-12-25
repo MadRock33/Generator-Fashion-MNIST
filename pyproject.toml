@@ -1,0 +1,13 @@
+[project]
+name = "generation-fashion-mnist"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "datasets==5.2.0",
+    "flow-matching==1.0.10",
+    "jupyterlab>=4.6.6",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+]
