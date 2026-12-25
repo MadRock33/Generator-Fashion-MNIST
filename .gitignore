@@ -2,13 +2,8 @@
 data/
 docs/
 
-# Сгенерированные модели и результаты
-models/
-results/
-
 # Окружение и служебные файлы
 .venv/
 .idea/
 __pycache__/
 *.py[cod]
-*.pt

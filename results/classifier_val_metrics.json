@@ -1,0 +1,8 @@
+{
+  "val_acc": 0.9206,
+  "best_epoch": 3,
+  "epochs": 3,
+  "seed": 42,
+  "val_size": 5000,
+  "classifier_checkpoint": "models/classifier.pt"
+}

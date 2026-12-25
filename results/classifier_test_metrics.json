@@ -1,0 +1,7 @@
+{
+  "val_acc": null,
+  "test_acc": 0.917,
+  "num_classes": 10,
+  "classifier_checkpoint": "models/classifier.pt",
+  "classifier_export": "models/classifier_ts.pt"
+}
